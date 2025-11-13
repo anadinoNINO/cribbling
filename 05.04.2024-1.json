@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Archer",
+    "age": 25,
+    "address": {
+        "street": "Rachel Stravenue",
+        "city": "Anthonychester",
+        "state": "New Hampshire",
+        "zip": "57007"
+    },
+    "contact": {
+        "phone": "599.236.6575x527",
+        "servicePhone": "800744249"
+    },
+    "birthday": "2000-19-06",
+    "ip": "136.233.21.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference design pressure crime school treat. World determine forget side environment focus woman building. Attention whom response rate institution protect. Mention close sea.",
+        "bio": "Amount television although top window manage pretty. Medical either plan generation notice happy. Ever once tonight ground pretty responsibility."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
