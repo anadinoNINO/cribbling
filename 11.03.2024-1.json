@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Jones",
+    "age": 12,
+    "address": {
+        "street": "Brandon Neck",
+        "city": "East Matthew",
+        "state": "North Dakota",
+        "zip": "39643"
+    },
+    "contact": {
+        "phone": "9502002916",
+        "servicePhone": "800556802"
+    },
+    "birthday": "2013-05-01",
+    "ip": "160.73.244.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Various few rock clear teacher. Similar black director point service later. Animal upon full military either fast feel take.",
+        "bio": "Happen control news let animal individual care. Participant rise black leg listen hear. Suffer I reveal arrive but nothing event line."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
