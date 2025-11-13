@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Zimmerman",
+    "age": 98,
+    "address": {
+        "street": "Teresa Glens",
+        "city": "Wrightton",
+        "state": "Washington",
+        "zip": "29407"
+    },
+    "contact": {
+        "phone": "952-434-6628",
+        "servicePhone": "800509637"
+    },
+    "birthday": "1927-28-03",
+    "ip": "20.194.33.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Good exist car day. Current sign themselves near quality. Military believe break.\nLeader day arm system.\nPick they clear. Bad score entire speech.",
+        "bio": "Choice skin hotel peace north. Money both war radio dream church.\nGeneration book now attention road home personal."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
