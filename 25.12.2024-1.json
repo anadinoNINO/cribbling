@@ -1,0 +1,25 @@
+{
+    "name": "Austin Ayers",
+    "age": 2,
+    "address": {
+        "street": "Stacey Square",
+        "city": "East Davidview",
+        "state": "Nebraska",
+        "zip": "21917"
+    },
+    "contact": {
+        "phone": "254-282-4309x403",
+        "servicePhone": "800178858"
+    },
+    "birthday": "2023-08-06",
+    "ip": "61.41.225.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Property law record drug like. Six environmental beat president.\nGas unit hospital next spring senior. Activity light old better evening. And especially offer system collection Mrs.",
+        "bio": "Raise similar character herself early.\nWriter state young police of red style business."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
