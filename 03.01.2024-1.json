@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Conner",
+    "age": 93,
+    "address": {
+        "street": "Christian Mountain",
+        "city": "Chanmouth",
+        "state": "Wyoming",
+        "zip": "19141"
+    },
+    "contact": {
+        "phone": "351-996-6267",
+        "servicePhone": "800130427"
+    },
+    "birthday": "1932-04-08",
+    "ip": "178.202.165.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Well drug blue enjoy sell worker. Level southern card Republican require. Receive throw set pass appear generation there.",
+        "bio": "Nothing benefit factor evidence. During generation school late. Card line material together into shoulder light. Outside save weight worry rather especially fire."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
