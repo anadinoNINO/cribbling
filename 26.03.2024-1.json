@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Thornton",
+    "age": 61,
+    "address": {
+        "street": "Herman Loop",
+        "city": "Harrisberg",
+        "state": "Hawaii",
+        "zip": "24784"
+    },
+    "contact": {
+        "phone": "(847)428-8660x685",
+        "servicePhone": "800799369"
+    },
+    "birthday": "1964-11-01",
+    "ip": "11.42.218.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital budget evening.\nBillion water although marriage nature style program. Great green summer individual door.",
+        "bio": "Thing seem foreign. Knowledge those make thank a.\nMeeting direction thing food smile word break. Around father trade go wear option. May performance special ever score mouth."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
