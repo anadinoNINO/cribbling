@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Armstrong",
+    "age": 97,
+    "address": {
+        "street": "Michael Meadows",
+        "city": "Elliottfort",
+        "state": "Michigan",
+        "zip": "70734"
+    },
+    "contact": {
+        "phone": "(238)728-6323x735",
+        "servicePhone": "800958170"
+    },
+    "birthday": "1928-05-11",
+    "ip": "101.145.178.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel beat book figure region practice. Center task country wish lead special research.",
+        "bio": "Few hear deep industry modern attack how. Modern finally yourself term. Nature perform by realize contain whatever follow.\nDinner popular hundred meet tell a. Experience then subject."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
