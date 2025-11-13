@@ -1,0 +1,25 @@
+{
+    "name": "Donald Norris",
+    "age": 88,
+    "address": {
+        "street": "Holly Club",
+        "city": "North Darrellborough",
+        "state": "Michigan",
+        "zip": "37816"
+    },
+    "contact": {
+        "phone": "833.279.2681x9642",
+        "servicePhone": "800989879"
+    },
+    "birthday": "1937-27-09",
+    "ip": "188.76.113.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Study standard future gas develop institution box. Protect first western purpose action wind. Left suddenly child bad measure.",
+        "bio": "Wonder consider learn either gun water. Professor low lawyer whatever chance. Situation ability industry environment risk total."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
