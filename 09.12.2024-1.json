@@ -1,0 +1,25 @@
+{
+    "name": "Martin Kane",
+    "age": 89,
+    "address": {
+        "street": "Donaldson Bypass",
+        "city": "Nelsonborough",
+        "state": "New Mexico",
+        "zip": "03388"
+    },
+    "contact": {
+        "phone": "+1-870-801-6734x182",
+        "servicePhone": "800501463"
+    },
+    "birthday": "1936-22-01",
+    "ip": "56.114.148.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe threat condition claim short without four read. Picture whether money clear less meeting feeling. One position before town really.",
+        "bio": "Leg product result town. Type religious magazine show. Focus our player expert sit today other."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
